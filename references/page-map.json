@@ -244,7 +244,7 @@
     },
     {
       "title": "Stereo Body Swap",
-      "description": "Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype.",
+      "description": "A two-person Quest prototype for sharing live stereo views. Explore mixed-ability collaboration, earlier artworks and studies, a paired drawing task and plans for open-source software.",
       "path": "projects/stereo-body-swap.html",
       "url": "https://mesmerprism.com/projects/stereo-body-swap.html",
       "group": "Project pages",
@@ -252,7 +252,7 @@
       "text": "https://mesmerprism.com/projects/stereo-body-swap.txt",
       "bibtex": "https://mesmerprism.com/projects/stereo-body-swap.bib",
       "cslJson": "https://mesmerprism.com/projects/stereo-body-swap.references.csl.json",
-      "references": 17
+      "references": 24
     },
     {
       "title": "Deep Dream",

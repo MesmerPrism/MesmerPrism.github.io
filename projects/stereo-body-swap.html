@@ -7,12 +7,12 @@
     <link rel="canonical" href="https://mesmerprism.com/projects/stereo-body-swap.html">
     <meta
         name="description"
-        content="Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype."
+        content="A two-person Quest prototype for sharing live stereo views. Explore mixed-ability collaboration, earlier artworks and studies, a paired drawing task and plans for open-source software."
     >
     <meta property="og:title" content="Stereo Body Swap | Mesmer Prism">
     <meta
         property="og:description"
-        content="Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype."
+        content="A two-person Quest prototype for sharing live stereo views. Explore mixed-ability collaboration, earlier artworks and studies, a paired drawing task and plans for open-source software."
     >
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://mesmerprism.com/projects/stereo-body-swap.html">
@@ -23,6 +23,8 @@
     <link rel="manifest" href="/site.webmanifest">
     <link rel="stylesheet" href="/assets/fonts.css">
     <link rel="stylesheet" href="/styles.css?v=20260609-logo">
+    <link rel="stylesheet" href="/projects/stereo-body-swap.css">
+    <script src="/projects/stereo-body-swap.js" defer></script>
     <!-- BEGIN agent-readable metadata -->
     <link rel="alternate" type="text/markdown" href="/projects/stereo-body-swap.md" title="Markdown version">
     <link rel="alternate" type="text/plain" href="/projects/stereo-body-swap.txt" title="Plain text version">
@@ -40,7 +42,7 @@
           "@type": "Article",
           "headline": "Stereo Body Swap",
           "name": "Stereo Body Swap",
-          "description": "Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype.",
+          "description": "A two-person Quest prototype for sharing live stereo views. Explore mixed-ability collaboration, earlier artworks and studies, a paired drawing task and plans for open-source software.",
           "author": {
                 "@type": "Person",
                 "name": "Till Holzapfel"
@@ -81,6 +83,9 @@
                 }
           ],
           "citation": [
+                "https://newmedia-art.org/cgi-bin/f2-encyclo.php?ID=9000000000067529&IDO=150000000022839&LG=GBR&la=&media=",
+                "https://www.mathieubriand.com/sys017-rer06-pig-eqn1525/",
+                "https://beanotherlab.org/home/work/the-library-of-ourselves/",
                 "https://artplatform.go.jp/collections/W301695",
                 "https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2",
                 "https://www.alexanderschubert.net/works/Unity_Switch.php",
@@ -92,6 +97,10 @@
                 "https://www.singaporeartmuseum.sg/-/media/sam/files/exhibitions/sensorium360/sensorium_shortguide_140721.pdf?inline=1",
                 "https://shunichikasahara.com/portfolio/parallel-eyes/",
                 "https://www.ycam.jp/archive/workshop/parallel-eyes/",
+                "https://lab.rekimoto.org/wp-content/uploads/2014/10/p113-nagai.pdf",
+                "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2020.00049/full",
+                "https://medium.com/@carman_neustaedter/touching-your-loved-ones-over-distance-d37db12fc95f",
+                "https://curis.ku.dk/ws/portalfiles/portal/411263560/Demand_characteristics_in_human_computer_experiments.pdf",
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003832",
                 "https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2",
                 "https://scielo.org.za/scielo.php?pid=S1445-73772020000100004&script=sci_arttext",
@@ -103,7 +112,8 @@
     </script>
     <!-- END agent-readable metadata -->
 </head>
-<body class="project-page">
+<body class="project-page sbs">
+    <a class="sbs-skip" href="#project">Skip to the project</a>
     <header class="site-header">
         <div class="shell header-row">
             <a class="site-name" href="/" aria-label="Mesmer Prism home">
@@ -120,22 +130,32 @@
         </div>
     </header>
 
-    <main class="shell">
+    <main class="shell" id="project">
         <section class="hero">
             <div class="hero-shell hero-shell--page">
-                <p class="eyebrow">Embodied perception · Mixed reality</p>
+                <p class="eyebrow">Mixed ability · Art and research · Quest prototype</p>
                 <h1>Stereo Body Swap</h1>
-                <p class="project-lede">Two people exchange live camera views. Each looks out from the other’s position. To decide where to look next, they have to move together.</p>
-                <p class="section-kicker">Quest prototype and research · <time datetime="2026-12-10">10 December 2026</time></p>
-                <div class="hero-actions">
-                    <a class="action-link action-link--strong" href="#what-changes">How it works</a>
-                    <a class="action-link" href="#installations">Installations</a>
-                    <a class="action-link" href="#evidence">Experiments</a>
-                    <a class="action-link" href="#coordination">Shared attention</a>
-                <a class="action-link" href="#mixing">Mixing views</a>
-                    <a class="action-link" href="#questions">Proposed study</a>
-                    <a class="action-link" href="#references">References</a>
-                </div>
+                <p class="project-lede">Two people exchange live camera views. I turn my head and you see the window. You look down and I see your hands.</p>
+                <p class="sbs-intro">My focus is mixed-ability collaboration. What can we make together when we move, sense or communicate in different ways? I plan to release the complete app as open source so others can run their own studies and create new work.</p>
+                <nav class="hero-actions" aria-label="Explore Stereo Body Swap">
+                    <a class="action-link action-link--strong" href="#mixed-ability">My research</a>
+                    <a class="action-link" href="#what-changes">How it works</a>
+                    <a class="action-link" href="#catalogue">Explore 19 precedents</a>
+                    <a class="action-link" href="#questions">Try a paired task</a>
+                    <a class="action-link" href="#collaborate">Collaborate</a>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section two-column" id="mixed-ability">
+            <div class="section-heading">
+                <p class="section-kicker">Mixed ability</p>
+                <h2>Can we share a gesture without copying it?</h2>
+            </div>
+            <div>
+                <p>Imagine drawing a line together. One person chooses where the line should turn. The other moves the pencil. A word, a glance or a switch can set the pace. Either person can suggest a pause or a different way to take part.</p>
+                <p>In <a class="inline-citation" href="https://doc.gold.ac.uk/aisb50/AISB50-S16/AISB50-S16-Bertrand-paper.pdf" target="_blank" rel="noopener noreferrer">BeAnotherLab’s <em>In Merce’s Wheels</em></a>, a visitor could point to a destination while a performer operated a powered wheelchair. That division of control interests me. Who chooses the next move? How does each person know that the other has understood?</p>
+                <p>A headset cannot tell me what it is like to live someone else’s life. I want to develop these encounters with disabled and non-disabled collaborators, including people who would prefer a role without a headset. The first question I’d ask is what each person wants to contribute.</p>
             </div>
         </section>
 
@@ -151,6 +171,28 @@
                 <p>Three questions help describe what happened. <em>Ownership</em> asks whether the visible hand felt like mine. <em>Agency</em> asks whether I felt I was causing its movement. <em>Self-location</em> asks where I felt I was sitting. Researchers have asked about ownership and agency separately even in a simple finger-tapping task (<a class="inline-citation" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10618832/" target="_blank" rel="noopener noreferrer">Rosso et al., 2023</a>).</p>
             </div>
         </section>
+
+        <section class="section two-column" id="collaborate">
+            <div class="section-heading">
+                <p class="section-kicker">Open source and collaboration</p>
+                <h2>What would you try with two headsets?</h2>
+            </div>
+            <div>
+                <p><strong>In development.</strong> I’ve tested live stereo exchange between two standalone Quest headsets over USB and Wi-Fi Direct. An operator can monitor both views from a laptop. The application is still private. I plan to release the complete source with setup instructions, calibration checks and sample study materials.</p>
+                <p>Earlier projects already exchanged and mixed views. My aim is to let people compare their own view, their partner’s view and a mixture in the same setup. In the current Blend mode, local brightness changes the mixture. I’d like to compare that with a fixed mix and see when each person loses sight of a hand.</p>
+                <p><strong>For independent studies,</strong> the <a href="#catalogue">catalogue</a> and <a href="#questions">paper exercise</a> are available now. Future work includes a direction cue that lets you keep your own view and guided sessions that wait for both people before moving on.</p>
+                <p><strong>For collaborations,</strong> I’d like to hear from disabled artists, performers, access practitioners, researchers and anyone with a task they’d like to try. Tell me what you’d like to make, who would take part and what would make the encounter workable for you. A sketch or a question is enough.</p>
+                <a class="action-link action-link--strong" href="/#contact">Get in touch with Till</a>
+            </div>
+        </section>
+
+        <nav class="sbs-reading" aria-label="Background reading">
+            <a href="#installations">Installations</a>
+            <a href="#evidence">Experiments</a>
+            <a href="#coordination">Shared attention</a>
+            <a href="#mixing">Mixing views</a>
+            <a href="#references">References</a>
+        </nav>
 
         <section class="section two-column" id="installations">
             <div class="section-heading">
@@ -199,7 +241,7 @@
             </div>
             <div>
                 <p>In 2010, <a class="inline-citation" href="https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2" target="_blank" rel="noopener noreferrer">Hiroki Kawasaki and colleagues</a> asked people to trace a conductor’s gesture with a stylus. Each person had two cameras. The researchers mixed the two left cameras and sent that picture to both left eyes. They did the same on the right. Both people could see both hands in stereo.</p>
-                <p>The researchers compared six arrangements. Each person could see their own view, both could follow the same camera pair, or they could exchange views. In the last two conditions, each view contributed half the picture. For one of those trials the participants wore different coloured gloves, one black and one red.</p>
+                <p>The researchers compared six arrangements. Each person could see their own view, both could follow the same camera pair, or they could exchange views. In the last two conditions, each view contributed half the picture. In one of those conditions the participants wore different coloured gloves, one black and one red.</p>
                 <p>How closely did the hands follow the same path? The mixed views tended to give smaller position errors. How closely did their speeds match? The researchers found particularly small speed errors when the views were exchanged. Only four people took part. One practiced participant worked with each of the other three, and supports limited head movement.</p>
                 <p>In Stereo Body Swap, the brightness of your own camera image affects how much of your partner’s image appears at each point. Moving a hand from a bright tabletop into shadow can change the mixture even when the controls stay still. A useful first test is to compare that hand against a fixed equal mix, then score the path and the speed separately.</p>
             </div>
@@ -207,14 +249,126 @@
 
         <section class="section two-column" id="questions">
             <div class="section-heading">
-                <p class="section-kicker">An experiment to try</p>
+                <p class="section-kicker">An exercise for two people</p>
                 <h2>Who repairs a missed cue?</h2>
+                <p>A proposed starting point for a study. The paper version needs no headset, physical contact or recording.</p>
+                <a class="action-link" href="/projects/stereo-body-swap-exercise.txt" download>Download the exercise</a>
             </div>
             <div>
-                <p>One proposed study for Stereo Body Swap starts with two people seated at a table. One traces a shape with a fingertip. The other follows. Halfway through, they trade roles. Whenever they lose the shape, either person can pause and suggest how to find each other again.</p>
-                <p>First compare pairs doing the same task in Own and Peer, varying which comes first. Keep the instructions and seating the same. Include both matched and freely timed movement so the effect of following a rhythm can be separated from the effect of changing the view. Then ask whether Blend helps people regain their place or makes the hands harder to distinguish.</p>
-                <p>Count how long the pair takes to resume together. Ask each person separately when they felt in control. Keep a record of interrupted video apart from the pair’s answers. A frozen image and a partner choosing to wait can look remarkably similar.</p>
-                <p>Either person should be free to stop without giving a reason. The exercise needs no physical contact or recording. Before inviting people to take part, check that either person can end transmission in both directions. Switching back to your own view says nothing about what the other headset can still see.</p>
+                <h3>Start with paper</h3>
+                <p>Sit comfortably with a sheet of paper and three marks on it. One person chooses the next mark, the other draws the line. Choose roles together. Either person can set the pace. A spoken cue, pointing, a communication device or an agreed signal can all work.</p>
+                <p>Agree on separate ways to pause and end the task. Try them first. Wait for both people to say or signal that they’re ready. When a cue is missed, let either partner suggest a way back. Trade roles if you both want to. Ask each person separately when they felt in control.</p>
+                <h3>What I’d compare with headsets</h3>
+                <p>First check that either person can stop transmission both ways and that the last picture clears on both displays. A switch back to Own only tells you what you see. Check that a delayed instruction cannot restart a stopped encounter. Make an operator-assisted exit available.</p>
+                <p>I’d compare Own and Peer in opposite orders across pairs, keeping the task and prompts the same. Then I’d try Blend. How long did the pair take to resume? Who suggested how to continue? Count video interruptions separately. A frozen image and a partner choosing to wait can look remarkably similar.</p>
+                <p>Either person can end the exercise without explaining why. If the task changes to meet an access need, describe the change alongside the observations.</p>
+            </div>
+        </section>
+
+        <section class="section" id="catalogue" aria-labelledby="catalogue-title">
+            <div class="section-heading">
+                <p class="section-kicker">Related work · 1972–2025</p>
+                <h2 id="catalogue-title">Whose view, and who controls it?</h2>
+                <p>Open a title to see what the participants did and where the comparison with Stereo Body Swap ends. The dates refer to the work or the account cited. Some projects appear here for a single configuration.</p>
+                <a href="/projects/stereo-body-swap-catalogue.csv" download>Download all 19 entries as CSV</a>
+            </div>
+            <div id="sbs-search" hidden></div>
+            <div id="sbs-results">
+                <details class="sbs-entry" data-type="Installation" data-view="Reflection">
+                    <summary><span>1972</span> <strong>Interface</strong> <span>Installation · Reflection</span></summary>
+                    <div><p><strong>Peter Campus.</strong> Stand in front of a sheet of glass and look for the place where your reflection and a live projection coincide.</p>
+                    <p>Two images can line up even when one reverses your movement. <a class="inline-citation" href="https://newmedia-art.org/cgi-bin/f2-encyclo.php?ID=9000000000067529&amp;IDO=150000000022839&amp;LG=GBR&amp;la=&amp;media=" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Interface</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Installation" data-view="Two-way">
+                    <summary><span>1993</span> <strong>Inter Dis-Communication Machine</strong> <span>Installation · Two-way</span></summary>
+                    <div><p><strong>Kazuhiko Hachiya.</strong> Two people direct each other’s view and hear each other’s surroundings over a radio link.</p>
+                    <p>The artist also lists a 1995 remake. The drawing leaves the original eye mapping open. <a class="inline-citation" href="https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Inter Dis-Communication Machine</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Installation" data-view="Switched">
+                    <summary><span>2004</span> <strong>SYS*017</strong> <span>Installation · Switched</span></summary>
+                    <div><p><strong>Mathieu Briand.</strong> A connector in the wall changes a wearer’s view. Someone at another socket can change it again.</p>
+                    <p>Who gets to change the picture, and who knows that it has changed? <a class="inline-citation" href="https://www.mathieubriand.com/sys017-rer06-pig-eqn1525/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for SYS*017</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="One-way">
+                    <summary><span>2008</span> <strong>If I Were You</strong> <span>Study · One-way</span></summary>
+                    <div><p><strong>Petkova and Ehrsson.</strong> A participant sees a mannequin or a person from a camera pair. In one experiment, two people shake hands.</p>
+                    <p>A reciprocal action can take place with only one person receiving video. <a class="inline-citation" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003832" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for If I Were You</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Mixed">
+                    <summary><span>2010</span> <strong>Sharing a conductor’s gesture</strong> <span>Study · Mixed</span></summary>
+                    <div><p><strong>Kawasaki and colleagues.</strong> Two people follow a path with styluses. In one condition both see equal mixtures of the two left cameras and the two right cameras.</p>
+                    <p>The closest comparison for a fixed stereo mix. Only four people took part and head movement was constrained. <a class="inline-citation" href="https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Sharing a conductor’s gesture</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Installation" data-view="Switched">
+                    <summary><span>2013–14</span> <strong>The Overview Installation</strong> <span>Installation · Switched</span></summary>
+                    <div><p><strong>Eugene Soh.</strong> Video goggles offer a view from above, a lateral view or the perspective of another person.</p>
+                    <p>The museum describes what visitors see. It leaves the precise camera arrangement open. <a class="inline-citation" href="https://www.singaporeartmuseum.sg/-/media/sam/files/exhibitions/sensorium360/sensorium_shortguide_140721.pdf?inline=1" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for The Overview Installation</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Performance" data-view="One-way">
+                    <summary><span>2014</span> <strong>In Merce’s Wheels</strong> <span>Performance · One-way</span></summary>
+                    <div><p><strong>BeAnotherLab.</strong> A visitor indicates where to go. A performer moves in a powered wheelchair while the visitor hears Merce’s story.</p>
+                    <p>Pointing and moving can be different contributions. One encounter cannot convey another person’s life. <a class="inline-citation" href="https://doc.gold.ac.uk/aisb50/AISB50-S16/AISB50-S16-Bertrand-paper.pdf" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for In Merce’s Wheels</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Performance" data-view="Two-way">
+                    <summary><span>2014</span> <strong>Body Swap and Gender Swap</strong> <span>Performance · Two-way</span></summary>
+                    <div><p><strong>BeAnotherLab.</strong> With a facilitator’s help, two people explore what happens when each sees the other’s body in place of their own.</p>
+                    <p>Movement, personal boundaries and the freedom to pause shape what the exchange means. <a class="inline-citation" href="https://beanotherlab.org/home/work/tmtba/body-swap/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Body Swap and Gender Swap</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Workshop" data-view="Tiled">
+                    <summary><span>2015</span> <strong>Parallel Eyes</strong> <span>Workshop · Tiled</span></summary>
+                    <div><p><strong>Shunichi Kasahara and collaborators.</strong> Four live views share each display. A drawing can borrow details from several people at once.</p>
+                    <p>Separate panes keep each image visible without superimposing the hands. <a class="inline-citation" href="https://shunichikasahara.com/portfolio/parallel-eyes/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Parallel Eyes</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Panoramic">
+                    <summary><span>2015</span> <strong>LiveSphere</strong> <span>Study · Panoramic</span></summary>
+                    <div><p><strong>Nagai, Kasahara and Rekimoto.</strong> A remote viewer chooses where to look within a panorama captured by six cameras on another person’s head.</p>
+                    <p>Turning to look somewhere else requires imagery outside the wearer’s forward view. <a class="inline-citation" href="https://lab.rekimoto.org/wp-content/uploads/2014/10/p113-nagai.pdf" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for LiveSphere</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Workshop" data-view="Recorded">
+                    <summary><span>From 2015</span> <strong>The Library of Ourselves</strong> <span>Workshop · Recorded</span></summary>
+                    <div><p><strong>BeAnotherLab.</strong> A pair can trade the roles of viewing a first-person film and guiding the tactile part of the encounter.</p>
+                    <p>A recorded viewpoint can still involve a live partner with a distinct role. <a class="inline-citation" href="https://beanotherlab.org/home/work/the-library-of-ourselves/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for The Library of Ourselves</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Installation" data-view="Switched">
+                    <summary><span>2019</span> <strong>Unity Switch</strong> <span>Installation · Switched</span></summary>
+                    <div><p><strong>Alexander Schubert.</strong> Eight people in four rooms begin with their own cameras. A switch can bring in someone else’s picture.</p>
+                    <p>The moment of a change can itself become part of the performance. <a class="inline-citation" href="https://www.alexanderschubert.net/works/Unity_Switch.php" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Unity Switch</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Two-way">
+                    <summary><span>2020</span> <strong>The Dortmund performance</strong> <span>Study · Two-way</span></summary>
+                    <div><p><strong>Harth and colleagues.</strong> Two people exchange live stereo views. An object, touch, a mirror and a staged reveal change the task as it unfolds.</p>
+                    <p>The interviews describe different reactions. They cannot isolate the camera exchange from the rest of the encounter. <a class="inline-citation" href="https://scielo.org.za/scielo.php?pid=S1445-73772020000100004&amp;script=sci_arttext" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for The Dortmund performance</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Two-way">
+                    <summary><span>2020</span> <strong>Seeing a friend’s body</strong> <span>Study · Two-way</span></summary>
+                    <div><p><strong>Tacikowski, Weijs and Ehrsson.</strong> Friends see their own or one another’s bodies with a live or delayed picture during touch.</p>
+                    <p>The deliberate three-second delay is an experimental condition, not a target for a headset. <a class="inline-citation" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7520895/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Seeing a friend’s body</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Mixed">
+                    <summary><span>2020</span> <strong>Two views of a hand</strong> <span>Study · Mixed</span></summary>
+                    <div><p><strong>Okumura, Ora and Miyake.</strong> The researchers changed the relative visibility of a live hand and a recorded hand, along with the timing of touch.</p>
+                    <p>Their comparison used a single live camera. It leaves open what two moving partners would experience. <a class="inline-citation" href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2020.00049/full" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Two views of a hand</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Mixed">
+                    <summary><span>2020 account</span> <strong>MyEyes</strong> <span>Study · Mixed</span></summary>
+                    <div><p><strong>Pan, Neustaedter and collaborators.</strong> People at a distance could compare an overlay with stacked views or a different camera image in each eye.</p>
+                    <p>Two feeds shown to different eyes serve a different purpose from a stereo pair. <a class="inline-citation" href="https://medium.com/@carman_neustaedter/touching-your-loved-ones-over-distance-d37db12fc95f" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for MyEyes</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Installation" data-view="Two-way">
+                    <summary><span>2020</span> <strong>The Autonomous Machine</strong> <span>Installation · Two-way</span></summary>
+                    <div><p><strong>BeAnotherLab.</strong> Timed instructions guide pairs through an installation at Technorama in Switzerland.</p>
+                    <p>What should happen to the next cue if one person needs more time? <a class="inline-citation" href="https://beanotherlab.org/home/work/the-autonomous-machine/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for The Autonomous Machine</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Two-way">
+                    <summary><span>2023</span> <strong>Keeping time together</strong> <span>Study · Two-way</span></summary>
+                    <div><p><strong>Rosso and colleagues.</strong> Partners follow metronomes while watching their own or each other’s tapping hands from fixed cameras.</p>
+                    <p>The pattern of losing and regaining a rhythm can tell us more than the average error. <a class="inline-citation" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10618832/" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for Keeping time together</span></a></p></div>
+                </details>
+                <details class="sbs-entry" data-type="Study" data-view="Recorded">
+                    <summary><span>2025</span> <strong>What people expect to feel</strong> <span>Study · Recorded</span></summary>
+                    <div><p><strong>Iarygina, Hornbæk and Mottelson.</strong> People read descriptions and watch demonstrations before rating how they expect a body ownership experiment to feel.</p>
+                    <p>Even a description can change expectations. Ask neutral questions before partners compare answers. <a class="inline-citation" href="https://curis.ku.dk/ws/portalfiles/portal/411263560/Demand_characteristics_in_human_computer_experiments.pdf" target="_blank" rel="noopener noreferrer">Read the source<span class="sbs-sr"> for What people expect to feel</span></a></p></div>
+                </details>
             </div>
         </section>
 
@@ -228,6 +382,9 @@
                 <section class="detail-block">
                     <h3>Installations and workshops</h3>
                     <ul class="reference-list">
+                        <li><strong>Frédérique Baumgartner.</strong> "<a class="reference-link" href="https://newmedia-art.org/cgi-bin/f2-encyclo.php?ID=9000000000067529&amp;IDO=150000000022839&amp;LG=GBR&amp;la=&amp;media=" target="_blank" rel="noopener noreferrer">Interface</a>." Encyclopédie nouveaux médias. Peter Campus’s 1972 installation.</li>
+                        <li><strong>Mathieu Briand.</strong> "<a class="reference-link" href="https://www.mathieubriand.com/sys017-rer06-pig-eqn1525/" target="_blank" rel="noopener noreferrer">SYS*017</a>." Installation in Kanazawa (2004). Description of the helmet and wall connections.</li>
+                        <li><strong>BeAnotherLab.</strong> "<a class="reference-link" href="https://beanotherlab.org/home/work/the-library-of-ourselves/" target="_blank" rel="noopener noreferrer">The Library of Ourselves</a>." Documentary films and guided encounters, from 2015.</li>
                         <li><strong>Art Platform Japan.</strong> "<a class="reference-link" href="https://artplatform.go.jp/collections/W301695" target="_blank" rel="noopener noreferrer">HACHIYA Kazuhiko, Inter Dis-Communication Machine</a>." Collection record W301695, work dated 1993.</li>
                         <li><strong>Kazuhiko Hachiya.</strong> "<a class="reference-link" href="https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2" target="_blank" rel="noopener noreferrer">Inter Dis-communication Machine</a>." Artist’s project sheet, Ars Electronica archive. Work dated 1993, remake 1995, apparatus diagram on p. 2.</li>
                         <li><strong>Alexander Schubert.</strong> "<a class="reference-link" href="https://www.alexanderschubert.net/works/Unity_Switch.php" target="_blank" rel="noopener noreferrer">Unity Switch</a>." Artist’s account of the installation and its camera routing (2019).</li>
@@ -244,6 +401,10 @@
                 <section class="detail-block">
                     <h3>Experimental and qualitative research</h3>
                     <ul class="reference-list">
+                        <li><strong>Shohei Nagai, Shunichi Kasahara and Jun Rekimoto.</strong> "<a class="reference-link" href="https://lab.rekimoto.org/wp-content/uploads/2014/10/p113-nagai.pdf" target="_blank" rel="noopener noreferrer">LiveSphere</a>." TEI 2015, pp. 113–116. DOI 10.1145/2677199.2680549.</li>
+                        <li><strong>Keisuke Okumura, Hiroki Ora and Yoshihiro Miyake.</strong> "<a class="reference-link" href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2020.00049/full" target="_blank" rel="noopener noreferrer">Investigating the Hand Ownership Illusion With Two Views Merged in</a>." Frontiers in Robotics and AI 7 (2020). DOI 10.3389/frobt.2020.00049.</li>
+                        <li><strong>Carman Neustaedter.</strong> "<a class="reference-link" href="https://medium.com/@carman_neustaedter/touching-your-loved-ones-over-distance-d37db12fc95f" target="_blank" rel="noopener noreferrer">Touching Your Loved Ones Over Distance</a>." Designer’s account of MyEyes (2020).</li>
+                        <li><strong>Olga Iarygina, Kasper Hornbæk and Aske Mottelson.</strong> "<a class="reference-link" href="https://curis.ku.dk/ws/portalfiles/portal/411263560/Demand_characteristics_in_human_computer_experiments.pdf" target="_blank" rel="noopener noreferrer">Demand characteristics in human–computer experiments</a>." International Journal of Human-Computer Studies (2025), §4. DOI 10.1016/j.ijhcs.2024.103379.</li>
                         <li><strong>Valeria I. Petkova and H. Henrik Ehrsson.</strong> "<a class="reference-link" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003832" target="_blank" rel="noopener noreferrer">If I Were You: Perceptual Illusion of Body Swapping</a>." PLOS ONE 3(12), e3832 (2008).</li>
                         <li><strong>Hiroki Kawasaki et al.</strong> "<a class="reference-link" href="https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2" target="_blank" rel="noopener noreferrer">Collaboration and Skill Transmission by First-person Perspective View Sharing Method</a>." ROBOMEC 2010, 1A1-G13. Figure 3, Table 1 and Figures 6–7. DOI 10.1299/jsmermd.2010._1A1-G13_1.</li>
                         <li><strong>Jonathan Harth et al.</strong> "<a class="reference-link" href="https://scielo.org.za/scielo.php?pid=S1445-73772020000100004&amp;script=sci_arttext" target="_blank" rel="noopener noreferrer">‘Who is this body?’ – A qualitative user study on ‘The Machine to be Another’ as a virtual embodiment system</a>." Indo-Pacific Journal of Phenomenology 20 (2020). DOI 10.1080/20797222.2020.1857953.</li>

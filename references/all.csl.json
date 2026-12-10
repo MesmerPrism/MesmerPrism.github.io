@@ -15478,6 +15478,90 @@
     "DOI": "10.1177/21522715261497426"
   },
   {
+    "id": "fr-d-rique-baumgartner-interface-1972",
+    "type": "webpage",
+    "title": "Interface",
+    "URL": "https://newmedia-art.org/cgi-bin/f2-encyclo.php?ID=9000000000067529&IDO=150000000022839&LG=GBR&la=&media=",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Frédérique Baumgartner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mathieu-briand-sys-017-2004",
+    "type": "webpage",
+    "title": "SYS*017",
+    "URL": "https://www.mathieubriand.com/sys017-rer06-pig-eqn1525/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Mathieu Briand"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    }
+  },
+  {
+    "id": "beanotherlab-the-library-of-ourselves-2015",
+    "type": "webpage",
+    "title": "The Library of Ourselves",
+    "URL": "https://beanotherlab.org/home/work/the-library-of-ourselves/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "BeAnotherLab"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    }
+  },
+  {
     "id": "art-platform-japan-hachiya-kazuhiko-inter-dis-communication-machine-1993",
     "type": "webpage",
     "title": "HACHIYA Kazuhiko, Inter Dis-Communication Machine",
@@ -15753,6 +15837,119 @@
       "date-parts": [
         [
           2015
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shohei-nagai-shunichi-kasahara-and-jun-rekimoto-livesphere-2015",
+    "type": "webpage",
+    "title": "LiveSphere",
+    "URL": "https://lab.rekimoto.org/wp-content/uploads/2014/10/p113-nagai.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Shohei Nagai, Shunichi Kasahara and Jun Rekimoto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    }
+  },
+  {
+    "id": "keisuke-okumura-hiroki-ora-and-yoshihiro-miyake-investigating-the-hand-ownership-illusion-with-two-views-2020",
+    "type": "article-journal",
+    "title": "Investigating the Hand Ownership Illusion With Two Views Merged in",
+    "URL": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2020.00049/full",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Keisuke Okumura, Hiroki Ora and Yoshihiro Miyake"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.3389/frobt.2020.00049/full"
+  },
+  {
+    "id": "carman-neustaedter-touching-your-loved-ones-over-distance-2020",
+    "type": "webpage",
+    "title": "Touching Your Loved Ones Over Distance",
+    "URL": "https://medium.com/@carman_neustaedter/touching-your-loved-ones-over-distance-d37db12fc95f",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Carman Neustaedter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    }
+  },
+  {
+    "id": "olga-iarygina-kasper-hornb-k-and-aske-mottelson-demand-characteristics-in-human-computer-experiments-2025",
+    "type": "webpage",
+    "title": "Demand characteristics in human–computer experiments",
+    "URL": "https://curis.ku.dk/ws/portalfiles/portal/411263560/Demand_characteristics_in_human_computer_experiments.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Olga Iarygina, Kasper Hornbæk and Aske Mottelson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
         ]
       ]
     }
