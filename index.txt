@@ -2,7 +2,7 @@ Mesmer Prism | Till Holzapfel
 
 Source: https://mesmerprism.com/
 Canonical HTML: https://mesmerprism.com/
-Generated: 2026-11-17
+Generated: 2026-12-10
 Description: Till Holzapfel: PhD research in mixed-ability human–swarm interaction, Combinatorial Swarmability, embodied perception, biofeedback, and open-source tools.
 Markdown: https://mesmerprism.com/index.md
 Plain text: https://mesmerprism.com/index.txt
@@ -474,6 +474,21 @@ Bressloff V1 Form Constants (https://mesmerprism.com/projects/bressloff-v1-form-
  Deep dive (https://mesmerprism.com/projects/bressloff-v1-form-constants-deep-dive.html)
  Source code (https://github.com/MesmerPrism/bressloff-v1-form-constants)
  Original notebook (https://github.com/karacsm/V1-sim)
+
+ Embodied perception
+
+Stereo Body Swap (https://mesmerprism.com/projects/stereo-body-swap.html)
+
+ When each person sees through the other’s headset, who decides where to look?
+ A two-person Quest prototype explores how people coordinate a shared view.
+
+ Status
+ In development
+ Focus
+ Live stereo video and joint action
+
+ Project and research (https://mesmerprism.com/projects/stereo-body-swap.html)
+ References (https://mesmerprism.com/projects/stereo-body-swap.html#references)
 
  Simulated psychedelic vision
 

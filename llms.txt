@@ -42,6 +42,7 @@ Use the Markdown alternates for compact reading. Use the BibTeX or CSL JSON alte
 - [Vocabulary for Weakly Bounded Bodies | Plasmatic Multitudes](https://mesmerprism.com/plasmatic-multitudes/terminology.md): Terms for semi-corporeal avatars, plasmatic bodies, particle bodies, swarm bodies, aura avatars, boundary precision, pseudo-haptics, and related design concepts.
 
 ## Project pages
+- [Stereo Body Swap](https://mesmerprism.com/projects/stereo-body-swap.md): Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype.
 - [Altered Xperience Project](https://mesmerprism.com/projects/altered-xperience-project.md): The Altered Xperience Project is a CIRCE-led citizen-science survey for anonymous altered-state reports, with multilingual questionnaires, feedback, scoring, exports, and collaborator workflow.
 - [Bioelectricity and Morphogenesis](https://mesmerprism.com/projects/bioelectricity.md): Bioelectricity and morphogenesis across Rusty Morphospace and Planarian Regeneration XR: source-bounded teaching models, data-first atlas navigation, reviewed records, observed Zenodo geometry, and marker replays.
 - [Brain Candy](https://mesmerprism.com/projects/brain-candy.md): Brain Candy studies rhythmic light, recursive visual structure, sound, breath, expectation, and interaction as tunable non-drug state-shift design.

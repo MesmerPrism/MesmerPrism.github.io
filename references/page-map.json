@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17",
+  "generated": "2026-12-10",
   "site": "https://mesmerprism.com",
   "pages": [
     {
@@ -241,6 +241,18 @@
       "bibtex": "https://mesmerprism.com/projects/combinatorial-swarmability.bib",
       "cslJson": "https://mesmerprism.com/projects/combinatorial-swarmability.references.csl.json",
       "references": 16
+    },
+    {
+      "title": "Stereo Body Swap",
+      "description": "Two people exchange live stereo camera views. How do they find their hands, negotiate movement and decide who leads? Artworks, experiments and a Quest prototype.",
+      "path": "projects/stereo-body-swap.html",
+      "url": "https://mesmerprism.com/projects/stereo-body-swap.html",
+      "group": "Project pages",
+      "markdown": "https://mesmerprism.com/projects/stereo-body-swap.md",
+      "text": "https://mesmerprism.com/projects/stereo-body-swap.txt",
+      "bibtex": "https://mesmerprism.com/projects/stereo-body-swap.bib",
+      "cslJson": "https://mesmerprism.com/projects/stereo-body-swap.references.csl.json",
+      "references": 14
     },
     {
       "title": "Deep Dream",
