@@ -28,10 +28,10 @@
     }
   },
   {
-    "id": "ars-electronica-impetus-and-movement",
+    "id": "kazuhiko-hachiya-inter-dis-communication-machine-1993",
     "type": "webpage",
-    "title": "Impetus and Movement",
-    "URL": "https://ars.electronica.art/export/en/impuls-und-bewegung-ars-electronica-export-bei-vw-berlin/",
+    "title": "Inter Dis-communication Machine",
+    "URL": "https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2",
     "accessed": {
       "date-parts": [
         [
@@ -44,9 +44,44 @@
     "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
     "author": [
       {
-        "literal": "Ars Electronica"
+        "literal": "Kazuhiko Hachiya"
       }
-    ]
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    }
+  },
+  {
+    "id": "alexander-schubert-unity-switch-2019",
+    "type": "webpage",
+    "title": "Unity Switch",
+    "URL": "https://www.alexanderschubert.net/works/Unity_Switch.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Alexander Schubert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    }
   },
   {
     "id": "beanotherlab-body-swap",
@@ -89,6 +124,34 @@
         "literal": "BeAnotherLab"
       }
     ]
+  },
+  {
+    "id": "philippe-bertrand-et-al-the-machine-to-be-another-embodiment-performance-to-prom-2014",
+    "type": "webpage",
+    "title": "'The Machine to Be Another': embodiment performance to promote empathy among individuals",
+    "URL": "https://doc.gold.ac.uk/aisb50/AISB50-S16/AISB50-S16-Bertrand-paper.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Philippe Bertrand et al"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    }
   },
   {
     "id": "beanotherlab-embodied-narratives",
@@ -244,6 +307,34 @@
       ]
     },
     "DOI": "10.1371/journal.pone.0003832"
+  },
+  {
+    "id": "hiroki-kawasaki-et-al-collaboration-and-skill-transmission-by-first-person-per-2010",
+    "type": "webpage",
+    "title": "Collaboration and Skill Transmission by First-person Perspective View Sharing Method",
+    "URL": "https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "note": "Referenced by Stereo Body Swap: https://mesmerprism.com/projects/stereo-body-swap.html",
+    "author": [
+      {
+        "literal": "Hiroki Kawasaki et al"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    }
   },
   {
     "id": "jonathan-harth-et-al-who-is-this-body-a-qualitative-user-study-on-the-machine-2020",

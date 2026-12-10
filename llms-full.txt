@@ -1214,6 +1214,7 @@ Embodied perception · Mixed reality
  [Installations](https://mesmerprism.com/projects/stereo-body-swap.html#installations)
  [Experiments](https://mesmerprism.com/projects/stereo-body-swap.html#evidence)
  [Shared attention](https://mesmerprism.com/projects/stereo-body-swap.html#coordination)
+ [Mixing views](https://mesmerprism.com/projects/stereo-body-swap.html#mixing)
  [Proposed study](https://mesmerprism.com/projects/stereo-body-swap.html#questions)
  [References](https://mesmerprism.com/projects/stereo-body-swap.html#references)
 
@@ -1233,13 +1234,17 @@ Embodied perception · Mixed reality
 
 ## What does the other person get to see?
 
- In 1993, Kazuhiko Hachiya made Inter Dis-Communication Machine (視聴覚交換マシン). Each wearer carried a camera aimed where they faced. Its picture travelled by radio to the other person’s glasses. A turn of the head became a way of offering someone a view, or taking it away. The collection record establishes the date. The exhibition description explains the two directions of transmission, leaving open whether each eye received a distinct image ([Art Platform Japan](https://artplatform.go.jp/collections/W301695), [Ars Electronica](https://ars.electronica.art/export/en/impuls-und-bewegung-ars-electronica-export-bei-vw-berlin/)).
+ In Kazuhiko Hachiya’s Inter Dis-Communication Machine (視聴覚交換マシン), turning your head could give someone else a view or take it away. [Hachiya’s diagram](https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2) shows a camera on each headset and wing-shaped antennas. Each wearer received the other’s picture by radio and heard the other person’s voice and surroundings. [Art Platform Japan](https://artplatform.go.jp/collections/W301695) dates the work to 1993. Hachiya also lists a 1995 remake, so the diagram leaves two questions open. Which components were there in 1993? Did each eye receive a distinct image?
 
  In BeAnotherLab’s The Machine To Be Another , a change in camera routing also changed the roles people could take. In the Classic arrangement a performer wore a camera vest and a visitor looked through it. The two-way arrangement sent each camera’s image to the other headset. In Gender Swap , the artists used that mutual dependence to ask how two people negotiate boundaries and consent ([technical documentation](https://github.com/BeAnotherLab/The-Machine-to-be-Another), [BeAnotherLab](https://beanotherlab.org/home/work/tmtba/body-swap/)).
+
+ Who controlled the camera in the vest? In [one early performance](https://doc.gold.ac.uk/aisb50/AISB50-S16/AISB50-S16-Bertrand-paper.pdf), turning the visitor’s head moved a motorized camera on the performer’s chest. The performer tried to match the visitor’s movements. When the performer fell behind, the visitor could slow down. Steering the picture and moving the body in it were two different jobs.
 
  For a typical Body Swap encounter, two facilitators guide the pair for about 10–15 minutes. The participants explore objects and mirrors before seeing their own bodies from across the space. In Embodied Narratives , a storyteller shares a live viewpoint while the visitor hears a recording of the teller’s voice. In The Autonomous Machine , first shown in Winterthur in 2020, the apparatus takes over the prompts. Whether a machine can recognize hesitation as well as another person remains an open question ([Body Swap](https://beanotherlab.org/home/work/tmtba/body-swap/), [Embodied Narratives](https://beanotherlab.org/home/work/tmtba/embodied-narratives/), [The Autonomous Machine](https://beanotherlab.org/home/work/the-autonomous-machine/)).
 
  Eugene Soh’s The Overview Installation offers another way to unsettle a familiar room. Wireless video goggles give visitors an overhead view, lateral vision or a view of one another from the other person’s position. In the overhead arrangement, you can see yourself move without taking anyone else’s place. The museum guide leaves the precise camera mounts in the two-person arrangement unspecified ([Singapore Art Museum, 2014](https://www.singaporeartmuseum.sg/-/media/sam/files/exhibitions/sensorium360/sensorium_shortguide_140721.pdf?inline=1)).
+
+ Alexander Schubert’s [Unity Switch](https://www.alexanderschubert.net/works/Unity_Switch.php) put a visitor and a performer in each of four rooms. They began with their own views, then exchanged them. A switching system could send any of the eight cameras to any headset. Once the picture came from another room, how could you work out whose movements would change it?
 
  Experiments
 
@@ -1265,6 +1270,18 @@ Embodied perception · Mixed reality
 
  Mattia Rosso and colleagues narrowed the scene to a tapping hand. Each person tried to follow a separate metronome while seeing their own or their partner’s hand, filmed from the front or above the shoulder. Across 19 pairs in the movement analysis, the partners’ rhythms were more closely linked when they could see each other’s hands. Viewing angle mattered for how their rhythms came back together over time. The average coordination score showed no overall advantage for one angle ([Rosso et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10618832/)).
 
+ Stereo video
+
+## Can two hands share one picture?
+
+ In 2010, [Hiroki Kawasaki and colleagues](https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2) asked people to trace a conductor’s gesture with a stylus. Each person had two cameras. The researchers mixed the two left cameras and sent that picture to both left eyes. They did the same on the right. Both people could see both hands in stereo.
+
+ The researchers compared six arrangements. Each person could see their own view, both could follow the same camera pair, or they could exchange views. In the last two conditions, each view contributed half the picture. For one of those trials the participants wore different coloured gloves, one black and one red.
+
+ How closely did the hands follow the same path? The mixed views tended to give smaller position errors. How closely did their speeds match? The researchers found particularly small speed errors when the views were exchanged. Only four people took part. One practiced participant worked with each of the other three, and supports limited head movement.
+
+ In Stereo Body Swap, the brightness of your own camera image affects how much of your partner’s image appears at each point. Moving a hand from a bright tabletop into shadow can change the mixture even when the controls stay still. A useful first test is to compare that hand against a fixed equal mix, then score the path and the speed separately.
+
  An experiment to try
 
 ## Who repairs a missed cue?
@@ -1287,11 +1304,15 @@ Embodied perception · Mixed reality
 
 - Art Platform Japan. "[HACHIYA Kazuhiko, Inter Dis-Communication Machine](https://artplatform.go.jp/collections/W301695)." Collection record W301695, work dated 1993.
 
-- Ars Electronica. "[Impetus and Movement](https://ars.electronica.art/export/en/impuls-und-bewegung-ars-electronica-export-bei-vw-berlin/)." Berlin exhibition, entry on Hachiya’s Inter-Discommunication Machine.
+- Kazuhiko Hachiya. "[Inter Dis-communication Machine](https://archive.aec.at/media/assets/c95de856f713b54635bd136d5cd47ce7.pdf#page=2)." Artist’s project sheet, Ars Electronica archive. Work dated 1993, remake 1995, apparatus diagram on p. 2.
+
+- Alexander Schubert. "[Unity Switch](https://www.alexanderschubert.net/works/Unity_Switch.php)." Artist’s account of the installation and its camera routing (2019).
 
 - BeAnotherLab. "[Body Swap](https://beanotherlab.org/home/work/tmtba/body-swap/)." Artist account of Body Swap and Gender Swap.
 
 - BeAnotherLab. "[The Machine to Be Another](https://github.com/BeAnotherLab/The-Machine-to-be-Another)." Software documentation for the two-way and Classic configurations.
+
+- Philippe Bertrand et al. "['The Machine to Be Another': embodiment performance to promote empathy among individuals](https://doc.gold.ac.uk/aisb50/AISB50-S16/AISB50-S16-Bertrand-paper.pdf)." AISB 2014. Early performances and visitor control of the camera.
 
 - BeAnotherLab. "[Embodied Narratives](https://beanotherlab.org/home/work/tmtba/embodied-narratives/)." Performance description.
 
@@ -1307,13 +1328,15 @@ Embodied perception · Mixed reality
 
 - Valeria I. Petkova and H. Henrik Ehrsson. "[If I Were You: Perceptual Illusion of Body Swapping](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003832)." PLOS ONE 3(12), e3832 (2008).
 
-- Jonathan Harth et al.. "[‘Who is this body?’ – A qualitative user study on ‘The Machine to be Another’ as a virtual embodiment system](https://scielo.org.za/scielo.php?pid=S1445-73772020000100004&script=sci_arttext)." Indo-Pacific Journal of Phenomenology 20 (2020). DOI 10.1080/20797222.2020.1857953.
+- Hiroki Kawasaki et al. "[Collaboration and Skill Transmission by First-person Perspective View Sharing Method](https://www.jstage.jst.go.jp/article/jsmermd/2010/0/2010__1A1-G13_1/_pdf#page=2)." ROBOMEC 2010, 1A1-G13. Figure 3, Table 1 and Figures 6–7. DOI 10.1299/jsmermd.2010._1A1-G13_1.
+
+- Jonathan Harth et al. "[‘Who is this body?’ – A qualitative user study on ‘The Machine to be Another’ as a virtual embodiment system](https://scielo.org.za/scielo.php?pid=S1445-73772020000100004&script=sci_arttext)." Indo-Pacific Journal of Phenomenology 20 (2020). DOI 10.1080/20797222.2020.1857953.
 
 - Pawel Tacikowski, Marieke L. Weijs and H. Henrik Ehrsson. "[Perception of Our Own Body Influences Self-Concept and Self-Incoherence Impairs Episodic Memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC7520895/)." iScience 23, 101429 (2020). DOI 10.1016/j.isci.2020.101429.
 
 - Daniel H. Landau, Béatrice S. Hasler and Doron Friedman. "[Virtual Embodiment Using 180° Stereoscopic Video](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01229/full)." Frontiers in Psychology 11, 1229 (2020).
 
-- Mattia Rosso et al.. "[Embodied perspective-taking enhances interpersonal synchronization: A body-swap study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10618832/)." iScience 26, 108099 (2023). DOI 10.1016/j.isci.2023.108099.
+- Mattia Rosso et al. "[Embodied perspective-taking enhances interpersonal synchronization: A body-swap study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10618832/)." iScience 26, 108099 (2023). DOI 10.1016/j.isci.2023.108099.
 </page>
 
 <page url="https://mesmerprism.com/plasmatic-multitudes/assets/calligraphy-reference-pack/board.html" path="plasmatic-multitudes/assets/calligraphy-reference-pack/board.html">
